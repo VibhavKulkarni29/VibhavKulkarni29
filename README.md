@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Vibhav Kulkarni
 
-<!--
-**VibhavKulkarni29/VibhavKulkarni29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+Mechanical Engineering Graduate passionate about Quality Engineering and the Automotive Industry.
 
-Here are some ideas to get you started:
+## 📜 Certifications
+- ✅ Six Sigma White Belt
+- ✅ Six Sigma Yellow Belt
+- 📖 Learning Six Sigma Green Belt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Quality Engineering
+- GD&T
+- Engineering Drawings
+- Root Cause Analysis
+- 7 QC Tools
+- Manufacturing Processes
+
+## 🌱 Currently Learning
+- GitHub
+- SPC
+- PFMEA
+- PPAP
+- Lean Manufacturing
+
+## 🎯 Career Goal
+To build a career as an Automotive Quality Engineer and contribute to Continuous Improvement and Manufacturing Excellence.
+
+📍 Pune, Maharashtra, India
